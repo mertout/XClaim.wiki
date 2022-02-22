@@ -1,3 +1,5 @@
+** Claim's events **
+
 ```
     @EventHandler
     public void onClaimCreate(ClaimCreateEvent event) {
