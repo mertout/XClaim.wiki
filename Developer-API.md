@@ -1,4 +1,4 @@
-** Claim's events **
+**Claim's events**
 
 ```
     @EventHandler
