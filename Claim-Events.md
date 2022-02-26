@@ -1,6 +1,6 @@
 **Claim Events**
 
-```
+```java
     @EventHandler
     public void onClaimCreate(ClaimCreateEvent event) {
         if (!event.getPlayer().isOp()) {
