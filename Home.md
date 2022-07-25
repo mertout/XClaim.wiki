@@ -4,4 +4,4 @@ _**Thank you for using XClaim**_
 
 > **For Claim Expressions: [Click!](https://github.com/mertout/XClaim/wiki/Claim-Expressions)**
 
-## Contact (discord): mert.out#3293​
+## Support Discord: https://discord.com/invite/HFPpZ96uWq
