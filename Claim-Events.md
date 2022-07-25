@@ -22,10 +22,6 @@
         event.setCancelled(true);
     }
     @EventHandler
-    public void onClaimBlockMove(ClaimBlockMoveEvent event) {
-        event.setCancelled(true);
-    }
-    @EventHandler
     public void onClaimDayRenew(ClaimDayRenewEvent event) {
         event.setCancelled(true);
     }
